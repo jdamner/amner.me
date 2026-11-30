@@ -48,7 +48,7 @@
     "@storybook/react-vite": "^10.6.9",
     "@tailwindcss/postcss": "^4.3.5",
     "@types/mdx": "^2.0.14",
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.11",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
